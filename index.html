@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="crud" >
+<div class="head">
+    <h2>CRUD Operations</h2>
+    <p>Product Management System</p>
+</div>
+<div class="input">
+    <input type="text" id="title" placeholder="title" >
+    <div class="price">
+        <input onkeyup="getTotal()" type="number" id="price" placeholder="price" >
+        <input onkeyup="getTotal()" type="number" id="taxes" placeholder="taxes" >
+        <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads" >
+        <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount" >
+        <small id="total">1234</small>
+
+    </div>
+    <input type="number" name="count" id="count" placeholder="count" >
+    <input type="text"  id="category" placeholder="category" >
+    <button id="submit" >Create</button>
+</div>
+<div class="output">
+    <div class="searchBlock">   
+        <input onkeyup="searchData(this.value)" type="text" placeholder="search" id="search">  
+        <div class="btnsearch">
+            <button onclick="getSearchMood(this.id)" id="Search Category" >Search by Category</button>
+            <button onclick="getSearchMood(this.id)" id="search title">Search by Title</button>
+        </div>
+    </div>
+    <div id="deleteAll">
+
+    </div>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>Price</th>
+            <th>Taxes</th>
+            <th>Ads</th>
+            <th>Discounts</th>
+            <th>Total</th>
+
+            <th>Category</th>
+            <th>update</th>
+            <th>Delete</th>
+
+        </tr>
+
+        <tbody id="tbody" >
+            <!-- <tr>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <td><button id="update">update</button></td>
+                <td><button id="delete">delete</button></td>
+
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <td><button id="update">update</button></td>
+                <td><button id="delete">delete</button></td>
+
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <td><button id="update">update</button></td>
+                <td><button id="delete">delete</button></td>
+
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>samsung</td>
+                <td>2000</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>2100</td>
+                <td>phone</td>
+                <td><button id="update">update</button></td>
+                <td><button id="delete">delete</button></td>
+
+            </tr> -->
+        </tbody>
+    </table>
+</div>
+</div>
+
+    <script src="Main.js"></script>
+</body>
+</html>
